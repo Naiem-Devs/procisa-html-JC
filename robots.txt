@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: 
+
+Sitemap: https://www.procisa.com.pa/sitemap.xml
+Sitemap: https://www.procisa.com.pa/blog-sitemap.xml
